@@ -1,0 +1,41 @@
+.faq{
+    padding:128px 177px 250px;
+    &__title{
+        font-size: 64px;
+        font-weight: bold;
+        margin-bottom: 40px;
+    }
+    &__question-box{
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        font-size:18px;
+        padding:16px 0;
+    }
+    
+    &__item{
+      
+        &:not(:last-of-type){
+            border-bottom: 1px solid rgba(0, 0, 0, 0.501);
+        }
+    }
+
+
+     &__answer{
+        padding:16px 0;
+    }
+
+}
+
+
+@media (max-width: 768px ) {
+  .faq{
+   padding: 128px 32px 250px;
+  }
+}
+
+@media (max-width: 465x ) {
+  .faq{
+   padding: 64px 20px 160px;
+  }
+}

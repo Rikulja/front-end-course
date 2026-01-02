@@ -1,0 +1,64 @@
+.header{
+   display:flex;
+   justify-content: space-between;
+   align-items: center;
+   padding:32px 64px;
+   box-sizing:border-box;
+   background:rgba(243,244,246,1);
+
+   &__list{
+    display:flex;
+    align-items:center;
+    gap:95px;
+   }
+
+  &__list_item{
+   font-size:20px;
+   line-height: 24px;
+
+   &:hover{
+    font-weight:bold;
+    cursor:pointer;
+   }
+   }
+
+
+   &__logo{
+    height:50px;
+   }
+
+   &__burger-menu{
+    width:30px;
+    height:24px;
+    display:none;
+  }
+}
+
+@media (max-width: 768px ) {
+  .header{
+    padding:32px;
+
+    
+    &__burger-menu{
+      display:block;
+    }
+
+    &__list{
+      display:none;
+    }
+  }
+}
+
+
+
+@media (max-width: 465px ) {
+  .header{
+    padding:32px 20px;
+
+    &__logo{
+    height:50px;
+    width:295px;
+   }
+  }
+
+}

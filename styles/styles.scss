@@ -1,0 +1,27 @@
+@import "components/header";
+@import "components/reset";
+@import "components/main";
+@import "components/highlights";
+@import "components/gallery";
+@import "components/download";
+@import "components/footer";
+@import "components/faq";
+
+
+
+wrapper{
+    max-width:1440px;
+    width:100%;
+    margin: 0 auto;
+    
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+}
+
+.hidden{
+  padding:0;
+  overflow:hidden;
+  height:0;
+}
