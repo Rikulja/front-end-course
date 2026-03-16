@@ -53,11 +53,23 @@
             </div>
             </div>
 
-            <div class="main__booking-block">
-                <div class="main__item">
-                <p class="main__item-title">Departure</p>
-                <input class="main__item-input" placeholder="Your City/Station" />
-                </div>
+         <div class="main__booking-block">
+            <div class="main__item">
+            <p class="main__item-title">Departure</p>
+            <div>
+        <input
+        class="main__item-input"
+        placeholder="Your City/Station"
+        id="city-input"
+        autocomplete="off"
+      />
+      <span id="clear-city-input">X</span>
+    </div>
+
+    <ul id="list"></ul>
+  </div>
+
+
 
                  <div class="main__item">
                 <p class="main__item-title">Arrival</p>
@@ -78,6 +90,22 @@
                 <span>Return</span>
                 </div>
             </div>
+
+            <div class="calendar" id="calendar">
+                <div>
+                    <button type="button" id="prev">prev</button>
+                    <button type="button" id="next">next</button>
+                </div>
+
+                <div class="month-box" id="month-box"></div>
+                   <div>
+                   <button type="button" id="reset">reset</button>
+                   <button type="button" id="apply">apply</button>
+                 </div>
+            </div>
+
+
+
             <button class="main__booking-btn">Find My Alpine Ride</button>
         </div>
         </div>
@@ -218,5 +246,6 @@
               <p>All Rights Reserved (Especially the Window Seats). </p>
             </div>
     </footer>
+    <script type="module" src="./scripts/script.js"></script>
 </body>
 </html>
